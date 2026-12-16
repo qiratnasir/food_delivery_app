@@ -160,7 +160,8 @@ class _MainScreenState extends State<MainScreen> {
   String _searchQuery = '';
 
   // User Data
-  final String userName = "Qirat Nasir";
+  // Demo profile data for the prototype. No real user information.
+  final String userName = "Demo User";
   final String userPhone = "0300 0000000";
   final String userAddress = "Sample Street, Karachi";
 
